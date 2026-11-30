@@ -1,6 +1,0 @@
-{
-  "name": "DIGITAL PRODUCT CATALOG",
-  "description": "Katalog digital furniture dengan AI Product Assistant untuk membantu karyawan toko memahami informasi produk, material, spesifikasi, SKU, dan keunggulan series.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
